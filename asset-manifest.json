@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/vapi-app/static/css/main.e2ea0e47.css",
+    "main.js": "/vapi-app/static/js/main.2a49790c.js",
+    "static/js/453.96453769.chunk.js": "/vapi-app/static/js/453.96453769.chunk.js",
+    "index.html": "/vapi-app/index.html",
+    "main.e2ea0e47.css.map": "/vapi-app/static/css/main.e2ea0e47.css.map",
+    "main.2a49790c.js.map": "/vapi-app/static/js/main.2a49790c.js.map",
+    "453.96453769.chunk.js.map": "/vapi-app/static/js/453.96453769.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e2ea0e47.css",
+    "static/js/main.2a49790c.js"
+  ]
+}
